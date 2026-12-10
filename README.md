@@ -101,7 +101,7 @@
   <tr>
      <h1 align="center">Order Performance Analysis</h1>
       <div align="center">
-        <h3>Product Sales Surged in 2020 but were not Sustained at High Levels</h3>
+        <h3>Product Sales Surged in 2018 but were not Sustained at High Levels</h3>
         <img width="1000" alt="Product sales graph from 2019 to 2022" src="assets/Order Performance/Order Performance by time.png"/>
       </div>
     <tr>
@@ -717,6 +717,7 @@
       <strong>“What differentiates the small group of customers who stayed?”</strong>
     </tr>
 </table>
+<br>
 <table align="center">
   <tr>
      <h1 align="center">Seller Performance Analysis</h1>
@@ -850,6 +851,8 @@
     To grow marketplace performance, we must guide new sellers toward smarter category choices, diversified portfolios, and competitive pricing strategies. The data makes it clear: success is achieved not by specialization, but by strategic breadth.”
     </tr>
 </table>
+
+<br>
 <table align="center">
   <tr>
      <h1 align="center">Average Order Value (AOV) Analysis</h1>
